@@ -72,3 +72,11 @@ After installation, you should be able to launch eClient.
 - Click save.
 - Relaunch eClient.
 - Congratulations! You have successfully logged in to eClient.
+
+## First Launch
+After logging in to a Minecraft Account, you can (you'll never guess it) launch Minecraft.
+- At first, you will see this for the launch button:
+
+![image](https://github.com/v-pun215/eClient/assets/67716965/114d6ee2-868f-4822-9c40-bc9b7dce0c98)
+- This is because you haven't downloaded Minecraft yet (or didn't select an already downloaded Minecraft Version).
+- To do this head to the "Installations" tab.
