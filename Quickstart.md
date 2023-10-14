@@ -81,4 +81,11 @@ After logging in to a Minecraft Account, you can (you'll never guess it) launch 
 - This is because you haven't downloaded Minecraft yet (or didn't select an already downloaded Minecraft Version).
 - To do this head to the "Installations" tab.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/a39a751d-de15-472b-9def-e8eedb29d45d)
-- For the first launch, you should download an un-modded
+- For the first launch, you should download an un-modded version of Minecraft, a.k.a. Vanilla.
+- Under the Run Options heading, select Vanilla.
+- Under the Vanilla heading, select the latest **release** (not snapshot).
+
+![image](https://github.com/v-pun215/eClient/assets/67716965/68cdda94-3916-49ab-ac9d-cba6915ba858)
+- Click the "Select Version" button.
+- Then, click the "Download" button.
+- It is recommended that you DO NOT leave the 
