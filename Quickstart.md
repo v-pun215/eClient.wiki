@@ -44,11 +44,17 @@ After installation, you should be able to launch eClient.
  - Congratulations! You have successfully logged in to eClient.
 
 ### ElyBy Login
+**Note:** This is a cracked method of login.
  - After opening eClient, go to the Accounts tab.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/d5a0e325-d639-4621-a748-65338fc8f0f6)
 - If you want to use ElyBy to log-in, select "ElyBy Login" in the drop down menu under the subheading "Type" subordinate to heading "Other Accounts".
 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/7fa48f81-7cea-4e7e-aef4-7ca3a1f66ba6)
-- Now under the subheading "Username",
+- Now under the subheading "Username", type any username (make sure to follow the guidelines set by Mojang), and click the "Save" button.
 
+![image](https://github.com/v-pun215/eClient/assets/67716965/2ead13d2-b690-45c2-ae7f-a3d58e7557ff)
+- Restart the launcher and you should see:
+
+![image](https://github.com/v-pun215/eClient/assets/67716965/7874b68c-d120-4512-88d1-b86b956b1c3e)
+ - Congratulations! You have successfully logged in to eClient.
 
