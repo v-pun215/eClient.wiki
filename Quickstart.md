@@ -92,4 +92,5 @@ After logging in to a Minecraft Account, you can (you'll never guess it) launch 
 - After installation, go to the Home tab and you should see this for the launch button:
 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/37ffd9fa-704d-4114-90ea-f25d681109b2)
-- Click on it,
+- Click on it, and enjoy Minecraft.
+
