@@ -58,7 +58,7 @@ After installation, you should be able to launch eClient.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/7874b68c-d120-4512-88d1-b86b956b1c3e)
  - Congratulations! You have successfully logged in to eClient.
 
-## Offline Login
+### Offline Login
 **Note:** This is a cracked method of login.
  - After opening eClient, go to the Accounts tab.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/d5a0e325-d639-4621-a748-65338fc8f0f6)
