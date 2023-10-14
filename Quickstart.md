@@ -88,4 +88,8 @@ After logging in to a Minecraft Account, you can (you'll never guess it) launch 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/68cdda94-3916-49ab-ac9d-cba6915ba858)
 - Click the "Select Version" button.
 - Then, click the "Download" button.
-- It is recommended that you DO NOT leave the 
+- It is recommended that you DO NOT leave the downloading page, as it causes Python to glitch out.
+- After installation, go to the Home tab and you should see this for the launch button:
+
+![image](https://github.com/v-pun215/eClient/assets/67716965/37ffd9fa-704d-4114-90ea-f25d681109b2)
+- Click on it,
