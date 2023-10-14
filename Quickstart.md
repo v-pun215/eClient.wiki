@@ -36,16 +36,19 @@ After installation, you should be able to launch eClient.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/30770183-4bb1-4aea-b6df-fc5e58f5e784)
  - Login normally (as you would on any other site).
  - Relaunch eClient after getting this message:
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/a4c73b7f-fe77-4903-95cc-deb2ba4b195d)
  - Now, when you open eClient you should see this in the top left corner of the GUI: (replacing "Username" with your username)
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/70ae6360-f882-4829-a0f3-cb58fc85e291)
  - Congratulations! You have successfully logged in to eClient.
 
 ### ElyBy Login
  - After opening eClient, go to the Accounts tab.
 ![image](https://github.com/v-pun215/eClient/assets/67716965/d5a0e325-d639-4621-a748-65338fc8f0f6)
-- If you want to use ElyBy to log-in, select "ElyBy Login" in the drop down menu under the header "Other Accounts".
+- If you want to use ElyBy to log-in, select "ElyBy Login" in the drop down menu under the subheading "Type" subordinate to heading "Other Accounts".
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/7fa48f81-7cea-4e7e-aef4-7ca3a1f66ba6)
-- 
+- Now under the subheading "Username",
 
 
