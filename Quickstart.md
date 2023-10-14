@@ -66,6 +66,7 @@ After installation, you should be able to launch eClient.
 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/bdaa3d85-c70b-4b20-af6e-984642cd2438)
  - Now, under the subheading "Username", type any username.
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/1338ab2c-c9c7-4101-9c49-1e7a182329ee)
 
 - Click save.
