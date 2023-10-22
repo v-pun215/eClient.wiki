@@ -32,4 +32,7 @@ This is the button that allows you to install Mods in Minecraft (from Modrinth).
 - Many mods have multiple versions that work on Forge AND Fabric.
 - Some mods only work on one Mod Loader as well.
 - If you are, say, downloading the ```Just Enough Items``` mod, then you would go to it's Modrinth page, and check whether it works with both the Mod Loaders. The ```Just Enough Items``` mod **does** work with both the loaders.
-- Now, this is the tricky part
+- Now, this is the tricky part: if you're making a modpack, or using a lot of mods, then you need to decide which Mod Loader you want to use. This impacts your selection of mods, but, you can't have both of the loaders working at once (at the moment). In simpler words, **all the mods you wish to install have to have a COMMON Mod Loader.**
+
+### Game Version
+- When playing Vanilla Minecraft, you need to decide
