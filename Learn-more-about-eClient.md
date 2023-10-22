@@ -35,4 +35,17 @@ This is the button that allows you to install Mods in Minecraft (from Modrinth).
 - Now, this is the tricky part: if you're making a modpack, or using a lot of mods, then you need to decide which Mod Loader you want to use. This impacts your selection of mods, but, you can't have both of the loaders working at once (at the moment). In simpler words, **all the mods you wish to install have to have a COMMON Mod Loader.**
 
 ### Game Version
-- When playing Vanilla Minecraft, you need to decide
+- When playing Vanilla Minecraft, you need to decide which version of Minecraft you want to play.
+- This applies in Modded Minecraft as well.
+- So, all your mods should be compatible with the version of Minecraft you want to play modded.
+- You can learn more about this for each mod on their Modrinth page.
+
+After filling out all the entries, you should click the Download button and your mod will be downloaded.
+## Mods Folder
+There will be a button adjacent to the download button:
+
+![image](https://github.com/v-pun215/eClient/assets/67716965/71ede271-ef70-43cd-8239-556f967e664c)
+
+This button opens the Minecraft Mods folder (which is C:/users/USERNAME/appdata/roaming/.minecraft/mods)
+
+You can see your installed mods there.
