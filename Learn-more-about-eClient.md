@@ -53,6 +53,7 @@ You can see your installed mods there.
 There is another way to see your installed mods. This does not require opening the File Explorer.
 
 You will see this button: 
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/504771f2-594f-4c82-b70f-08b9e8bf2950)
 
 If you click on it, a pop-up window will open listing the mods in the mods folder.
@@ -61,6 +62,7 @@ If you don't have any mods installed, then the window will not open.
 
 ## Minecraft Changelog
 In the Hone tab, you will also see this button: 
+
 ![image](https://github.com/v-pun215/eClient/assets/67716965/68b319ce-af5f-4de4-8dfb-0767fd0e1a63)
 
 If you click on it, a pop-up window will open which will list the changelog for Minecraft 1.20 and 1.19.
