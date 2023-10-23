@@ -12,7 +12,6 @@ After opening up the Home tab, you will see this button:
 
 This is the button that allows you to install Mods in Minecraft (from Modrinth).
 
-## Guide
 - Upon clicking, the button opens a pop-up window:
 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/772d75d9-d605-40b5-bf46-7bbf3a590449)
@@ -41,7 +40,7 @@ This is the button that allows you to install Mods in Minecraft (from Modrinth).
 - You can learn more about this for each mod on their Modrinth page.
 
 After filling out all the entries, you should click the Download button and your mod will be downloaded.
-## Mods Folder
+### Mods Folder
 There will be a button adjacent to the download button:
 
 ![image](https://github.com/v-pun215/eClient/assets/67716965/71ede271-ef70-43cd-8239-556f967e664c)
@@ -50,7 +49,7 @@ This button opens the Minecraft Mods folder (which is C:/users/USERNAME/appdata/
 
 You can see your installed mods there.
 
-## Mods List
+### Mods List
 There is another way to see your installed mods. This does not require opening the File Explorer.
 
 You will see this button: 
@@ -59,3 +58,9 @@ You will see this button:
 If you click on it, a pop-up window will open listing the mods in the mods folder.
 
 If you don't have any mods installed, then the window will not open.
+
+## Minecraft Changelog
+In the Hone tab, you will also see this button: 
+![image](https://github.com/v-pun215/eClient/assets/67716965/68b319ce-af5f-4de4-8dfb-0767fd0e1a63)
+
+If you click on it, a pop-up window will open which will list the changelog for Minecraft 1.20 and 1.19.
